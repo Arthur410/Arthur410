@@ -22,7 +22,7 @@ with React, TypeScript and modern frontend architecture.
 
 ## About
 
-I am a **Senior Frontend Developer** with 5+ years of experience in web development.
+I am a **Senior Frontend Developer** with 6+ years of experience in web development.
 
 My main focus is **building reliable frontend systems**: clean interfaces, predictable state management, reusable components, scalable project architecture and maintainable codebases.
 
